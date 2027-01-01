@@ -20,7 +20,7 @@ async function loadDetails() {
     const data = await response.json();
     const movie = data.meta;
     if (!movie) throw new Error("Movie not found");
-    console.log(movie); // check here for the vote count field
+    console.log(movie); 
 
     const image = document.createElement("img");
     image.src = movie.poster;
